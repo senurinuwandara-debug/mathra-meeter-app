@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mathra Meter</string>
+    <string name="notification_channel_name">Active Trip Meter</string>
+    <string name="notification_channel_desc">Shows live fare, distance, and duration while a trip is active.</string>
+    <string name="notification_title_running">Mathra Meter • Trip Active</string>
+    <string name="notification_title_paused">Mathra Meter • Trip Paused</string>
+</resources>

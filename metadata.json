@@ -1,0 +1,6 @@
+{
+  "name": "Mathra Meter",
+  "description": "GPS-based three-wheeler digital taxi meter for Sri Lanka with LKR fare tracking, trip history, and Sinhala/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

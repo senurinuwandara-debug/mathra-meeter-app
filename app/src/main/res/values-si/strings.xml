@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mathra Meter</string>
+    <string name="notification_channel_name">සක්‍රිය මීටර GPS ධාවනය</string>
+    <string name="notification_channel_desc">ගමන ක්‍රියාත්මක වන විට සජීවී ගාස්තුව, GPS දුර සහ කාලය පෙන්වයි.</string>
+    <string name="notification_title_running">Mathra Meter • ගමන ක්‍රියාත්මකයි</string>
+    <string name="notification_title_paused">Mathra Meter • ගමන විරාමයේ</string>
+</resources>
